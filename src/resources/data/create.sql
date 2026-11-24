@@ -1,0 +1,35 @@
+PRAGMA foreign_keys = ON;
+
+DROP TABLE IF EXISTS Theme;
+DROP TABLE IF EXISTS Cadeau;
+DROP TABLE IF EXISTS Annee;
+DROP TABLE IF EXISTS Jour;
+
+CREATE TABLE Theme (
+    idTh INTEGER PRIMARY KEY AUTOINCREMENT,
+    nomTh TEXT
+);
+
+create table Cadeau (
+    idC INTEGER PRIMARY KEY AUTOINCREMENT,
+    nomC TEXT,
+    image text,
+    code text
+);
+
+CREATE TABLE Annee (
+    idA INTEGER PRIMARY KEY AUTOINCREMENT,
+    year INTEGER,
+    idTh INTEGER,
+    CONSTRAINT fkTheme FOREIGN KEY (idTh) REFERENCES Theme(idTh)
+);
+
+CREATE TABLE Jour (
+    idJ INTEGER PRIMARY KEY AUTOINCREMENT,
+    numero INTEGER,
+    ouverte TEXT DEFAULT 'F' NOT NULL,
+    idA INTEGER,
+    idC INTEGER,
+    CONSTRAINT fkAnnee FOREIGN KEY (idA) REFERENCES Annee(idA)
+    CONSTRAINT fkCadeau FOREIGN KEY (idC) REFERENCES Annee(idC)
+);

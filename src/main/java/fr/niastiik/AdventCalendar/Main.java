@@ -1,0 +1,60 @@
+package fr.niastiik.AdventCalendar;
+
+import javafx.application.Application;
+import javafx.scene.Scene;
+import javafx.scene.layout.BorderPane;
+import javafx.stage.Stage;
+
+import java.awt.Dimension;
+import java.awt.Toolkit;
+import java.util.ArrayList;
+import java.util.List;
+
+import fr.niastiik.AdventCalendar.BD.CreationBD;
+import fr.niastiik.AdventCalendar.BD.GestionBD;
+import fr.niastiik.AdventCalendar.Classes.Cadeau;
+import fr.niastiik.AdventCalendar.Classes.Theme;
+
+public class Main extends Application {
+
+    public static GestionBD bd;
+
+    public static List<Theme> themes;
+    public static List<Cadeau> cadeaux;
+
+    private Stage stage;
+    private Scene scene;
+
+    private static final Dimension SCREEN_SIZE = Toolkit.getDefaultToolkit().getScreenSize();
+
+    public final int w = (int) SCREEN_SIZE.getWidth();
+    public final int h = (int) SCREEN_SIZE.getHeight();
+
+    @Override
+    public void init() {
+        //
+    }
+
+    @Override
+    public void start(Stage stage) {
+        BorderPane root = new Accueil(this);
+        this.scene = new Scene(root, w, h);
+        stage.setTitle("AdventCalendar");
+        this.stage = stage;
+        this.stage.setScene(scene);
+        this.stage.show();
+    }
+
+    public static void main(String[] args) {
+        themes = new ArrayList<>();
+        cadeaux = new ArrayList<>();
+        bd = new GestionBD(new CreationBD().getConnection());
+
+        bd.createThemes();
+        //launch(args);
+
+        for(Theme th : themes){
+            System.out.println(th);
+        }
+    }
+}

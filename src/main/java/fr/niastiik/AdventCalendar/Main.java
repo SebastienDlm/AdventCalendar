@@ -12,7 +12,9 @@ import java.util.List;
 
 import fr.niastiik.AdventCalendar.BD.CreationBD;
 import fr.niastiik.AdventCalendar.BD.GestionBD;
+import fr.niastiik.AdventCalendar.Classes.Annee;
 import fr.niastiik.AdventCalendar.Classes.Cadeau;
+import fr.niastiik.AdventCalendar.Classes.Jour;
 import fr.niastiik.AdventCalendar.Classes.Theme;
 
 public class Main extends Application {
@@ -21,6 +23,8 @@ public class Main extends Application {
 
     public static List<Theme> themes;
     public static List<Cadeau> cadeaux;
+    public static List<Annee> annees;
+    public static  List<Jour> jours;
 
     private Stage stage;
     private Scene scene;
@@ -48,13 +52,15 @@ public class Main extends Application {
     public static void main(String[] args) {
         themes = new ArrayList<>();
         cadeaux = new ArrayList<>();
+        annees = new ArrayList<>();
+        jours = new ArrayList<>();
+
         bd = new GestionBD(new CreationBD().getConnection());
-
         bd.createThemes();
-        //launch(args);
+        bd.createCadeaux();
+        bd.createAnnees();
+        bd.createJours();
 
-        for(Theme th : themes){
-            System.out.println(th);
-        }
+        launch(args);
     }
 }

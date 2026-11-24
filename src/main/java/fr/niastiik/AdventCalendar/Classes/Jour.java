@@ -2,20 +2,26 @@ package fr.niastiik.AdventCalendar.Classes;
 
 public class Jour {
 
+    private int id;
     private int numero;
     private Annee annee;
     private Cadeau cadeau;
     private boolean ouverte;
     
-    public Jour(int num, Annee year, Cadeau kdo, boolean ouv){
+    public Jour(int id, int num, Annee year, Cadeau kdo, boolean ouv){
+        this.id = id;
         this.numero = num;
         this.annee = year;
         this.cadeau = kdo;
         this.ouverte = ouv;
     }
 
+    public int getId() {
+        return this.id;
+    }
+
     public int getNumero() {
-        return numero;
+        return this.numero;
     }
 
     public void setNumero(int numero) {
@@ -23,7 +29,7 @@ public class Jour {
     }
 
     public Annee getAnnee() {
-        return annee;
+        return this.annee;
     }
 
     public void setAnnee(Annee annee) {
@@ -31,7 +37,7 @@ public class Jour {
     }
 
     public Cadeau getCadeau() {
-        return cadeau;
+        return this.cadeau;
     }
 
     public void setCadeau(Cadeau cadeau) {

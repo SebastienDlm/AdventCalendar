@@ -6,14 +6,20 @@ import javafx.scene.image.Image;
 
 public class Cadeau {
     
+    private int id;
     private String nom;
     private String image;
     private String code;
 
-    public Cadeau(String nom, String image, String code){
+    public Cadeau(int id, String nom, String image, String code){
+        this.id = id;
         this.nom = nom;
         this.image = image;
         this.code = code;
+    }
+
+    public int getId() {
+        return id;
     }
 
     public String getNom() {

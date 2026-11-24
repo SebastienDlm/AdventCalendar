@@ -7,6 +7,8 @@ import javafx.stage.Stage;
 
 import java.awt.Dimension;
 import java.awt.Toolkit;
+import java.time.LocalDate;
+import java.time.Month;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -26,13 +28,16 @@ public class Main extends Application {
     public static List<Annee> annees;
     public static  List<Jour> jours;
 
+    public static int jourActuel = LocalDate.now().getDayOfMonth();
+    public static Month moisActuel = LocalDate.now().getMonth();
+
     private Stage stage;
     private Scene scene;
 
     private static final Dimension SCREEN_SIZE = Toolkit.getDefaultToolkit().getScreenSize();
 
     public final int w = (int) SCREEN_SIZE.getWidth();
-    public final int h = (int) SCREEN_SIZE.getHeight();
+    public final int h = (int) SCREEN_SIZE.getHeight()-70;
 
     @Override
     public void init() {
@@ -44,6 +49,7 @@ public class Main extends Application {
         BorderPane root = new Accueil(this);
         this.scene = new Scene(root, w, h);
         stage.setTitle("AdventCalendar");
+        stage.setFullScreen(false);
         this.stage = stage;
         this.stage.setScene(scene);
         this.stage.show();

@@ -1,4 +1,4 @@
-package fr.niastiik.AdventCalendar.Classes;
+package fr.niastiik.AdventCalendar.models;
 
 public class Annee {
 

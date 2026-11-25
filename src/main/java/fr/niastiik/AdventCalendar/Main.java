@@ -12,12 +12,14 @@ import java.time.Month;
 import java.util.ArrayList;
 import java.util.List;
 
-import fr.niastiik.AdventCalendar.BD.CreationBD;
-import fr.niastiik.AdventCalendar.BD.GestionBD;
-import fr.niastiik.AdventCalendar.Classes.Annee;
-import fr.niastiik.AdventCalendar.Classes.Cadeau;
-import fr.niastiik.AdventCalendar.Classes.Jour;
-import fr.niastiik.AdventCalendar.Classes.Theme;
+import fr.niastiik.AdventCalendar.bd.CreationBD;
+import fr.niastiik.AdventCalendar.bd.GestionBD;
+import fr.niastiik.AdventCalendar.models.Annee;
+import fr.niastiik.AdventCalendar.models.Cadeau;
+import fr.niastiik.AdventCalendar.models.Jour;
+import fr.niastiik.AdventCalendar.views.Case;
+import fr.niastiik.AdventCalendar.models.Theme;
+import fr.niastiik.AdventCalendar.views.Accueil;
 
 public class Main extends Application {
 
@@ -51,6 +53,13 @@ public class Main extends Application {
         stage.setTitle("AdventCalendar");
         stage.setFullScreen(false);
         this.stage = stage;
+        this.stage.setScene(scene);
+        this.stage.show();
+    }
+
+    public void openCase(Jour j) {
+        BorderPane p = new Case(this, j);
+        this.scene = new Scene(p, w, h);
         this.stage.setScene(scene);
         this.stage.show();
     }

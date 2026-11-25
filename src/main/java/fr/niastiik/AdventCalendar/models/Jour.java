@@ -1,4 +1,6 @@
-package fr.niastiik.AdventCalendar.Classes;
+package fr.niastiik.AdventCalendar.models;
+
+import fr.niastiik.AdventCalendar.Main;
 
 public class Jour {
 
@@ -50,6 +52,10 @@ public class Jour {
 
     public void setOuverte(boolean ouverte) {
         this.ouverte = ouverte;
+
+        if(this.ouverte == true){
+            Main.bd.caseOuverte(this);
+        }
     }
 
     @Override

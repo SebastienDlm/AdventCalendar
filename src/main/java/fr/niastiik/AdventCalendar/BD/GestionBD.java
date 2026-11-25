@@ -1,4 +1,4 @@
-package fr.niastiik.AdventCalendar.BD;
+package fr.niastiik.AdventCalendar.bd;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;
@@ -6,10 +6,10 @@ import java.sql.ResultSet;
 import java.sql.SQLException;
 
 import fr.niastiik.AdventCalendar.Main;
-import fr.niastiik.AdventCalendar.Classes.Annee;
-import fr.niastiik.AdventCalendar.Classes.Cadeau;
-import fr.niastiik.AdventCalendar.Classes.Jour;
-import fr.niastiik.AdventCalendar.Classes.Theme;
+import fr.niastiik.AdventCalendar.models.Annee;
+import fr.niastiik.AdventCalendar.models.Cadeau;
+import fr.niastiik.AdventCalendar.models.Jour;
+import fr.niastiik.AdventCalendar.models.Theme;
 
 public class GestionBD {
 
@@ -109,6 +109,18 @@ public class GestionBD {
             }
         } catch (SQLException e) {
             System.err.println("Impossible de récupérer la table Theme : " + e.getMessage());
+        }
+    }
+
+    public void caseOuverte(Jour j){
+        String sql = "UPDATE Jour SET ouverte = ? WHERE idJ = ?";
+
+        try (PreparedStatement ps = this.co.prepareStatement(sql)) {
+            ps.setString(1, "T");
+            ps.setInt(2, j.getId());
+            ps.executeUpdate();
+        } catch (SQLException e) {
+            System.err.println("Impossible de récupérer la table Jour : " + e.getMessage());
         }
     }
 }

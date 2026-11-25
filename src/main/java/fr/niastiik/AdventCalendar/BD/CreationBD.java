@@ -1,4 +1,4 @@
-package fr.niastiik.AdventCalendar.BD;
+package fr.niastiik.AdventCalendar.bd;
 
 import java.sql.Connection;
 import java.sql.DriverManager;

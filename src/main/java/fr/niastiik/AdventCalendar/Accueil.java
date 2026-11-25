@@ -27,8 +27,9 @@ public class Accueil extends BorderPane{
         for (int i = 0; i < 24; i++){
             int jour = i + 1;
 
-            String j = String.format("Jour %02d", jour);
+            String j = String.format("%02d", jour);
             Button btn = new Button(j);
+            btn.setGraphic(center);
             btn.setPrefSize(60, 60);
 
             // if(Main.moisActuel == Month.DECEMBER && Main.jourActuel < jourActuel){

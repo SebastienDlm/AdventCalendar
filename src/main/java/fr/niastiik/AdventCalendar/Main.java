@@ -26,7 +26,7 @@ public class Main extends Application {
     public static List<Theme> themes;
     public static List<Cadeau> cadeaux;
     public static List<Annee> annees;
-    public static  List<Jour> jours;
+    public static List<Jour> jours;
 
     public static int jourActuel = LocalDate.now().getDayOfMonth();
     public static Month moisActuel = LocalDate.now().getMonth();

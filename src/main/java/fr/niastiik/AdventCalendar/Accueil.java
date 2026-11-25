@@ -1,7 +1,5 @@
 package fr.niastiik.AdventCalendar;
 
-import java.time.Month;
-
 import javafx.geometry.Insets;
 import javafx.geometry.Pos;
 import javafx.scene.control.Button;
@@ -27,13 +25,13 @@ public class Accueil extends BorderPane{
         center.setPadding(new Insets(20));
 
         for (int i = 0; i < 24; i++){
-            int jourActuel = i + 1;
+            int jour = i + 1;
 
-            String j = String.format("Jour %02d", jourActuel);
+            String j = String.format("Jour %02d", jour);
             Button btn = new Button(j);
             btn.setPrefSize(60, 60);
 
-            // if(Main.moisActuel != Month.DECEMBER || Main.jourActuel != jourActuel){
+            // if(Main.moisActuel == Month.DECEMBER && Main.jourActuel < jourActuel){
             //     btn.setDisable(true);
             // }
 

@@ -2,7 +2,6 @@ package fr.niastiik.AdventCalendar;
 
 import javafx.application.Application;
 import javafx.scene.Scene;
-import javafx.scene.layout.BorderPane;
 import javafx.stage.Stage;
 
 import java.awt.Dimension;
@@ -24,6 +23,7 @@ import fr.niastiik.AdventCalendar.views.Accueil;
 public class Main extends Application {
 
     public static GestionBD bd;
+    private Accueil accueil;
 
     public static List<Theme> themes;
     public static List<Cadeau> cadeaux;
@@ -48,8 +48,8 @@ public class Main extends Application {
 
     @Override
     public void start(Stage stage) {
-        BorderPane root = new Accueil(this);
-        this.scene = new Scene(root, w, h);
+        this.accueil = new Accueil(this);
+        this.scene = new Scene(this.accueil, w, h);
         stage.setTitle("AdventCalendar");
         stage.setFullScreen(false);
         this.stage = stage;
@@ -58,10 +58,15 @@ public class Main extends Application {
     }
 
     public void openCase(Jour j) {
-        BorderPane p = new Case(this, j);
-        this.scene = new Scene(p, w, h);
-        this.stage.setScene(scene);
-        this.stage.show();
+    this.scene.setRoot(new Case(this, j));
+}
+
+    public void retourAccueil() {
+        if (this.accueil == null) {
+            this.accueil = new Accueil(this);
+        }
+        this.accueil.update();
+        this.scene.setRoot(this.accueil);
     }
 
     public static void main(String[] args) {

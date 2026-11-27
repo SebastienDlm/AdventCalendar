@@ -19,6 +19,17 @@ public class Accueil extends BorderPane{
 
     private final Main main;
 
+    private static final Image BG_IMAGE = new Image(Accueil.class.getResourceAsStream("/img/2026/Background.jpeg"));
+    private static final Image OUVERTE_IMAGE = new Image(Accueil.class.getResourceAsStream("/img/2026/cases/Ouverte.jpeg"));
+    private static final Image[] CASE_IMAGES = new Image[24];
+    static {
+        for (int i = 0; i < 24; i++) {
+            CASE_IMAGES[i] = new Image(
+                Accueil.class.getResourceAsStream("/img/2026/cases/" + (i + 1) + ".jpeg")
+            );
+        }
+    }
+
     public Accueil(Main main){
         super();
         this.main = main;
@@ -26,37 +37,32 @@ public class Accueil extends BorderPane{
         this.setCenter(this.center());
     }
 
-    private GridPane center(){
+    private GridPane center() {
         GridPane center = new GridPane();
 
-        Image image = new Image(getClass().getResourceAsStream("/img/2026/Background.jpeg"));
         BackgroundImage backgroundImage = new BackgroundImage(
-            image, BackgroundRepeat.NO_REPEAT, BackgroundRepeat.NO_REPEAT, BackgroundPosition.CENTER,
-            new BackgroundSize(100, 100, true, true, false, true)
+            BG_IMAGE, BackgroundRepeat.NO_REPEAT, BackgroundRepeat.NO_REPEAT, BackgroundPosition.CENTER,
+            new BackgroundSize(1.0, 1.0, true, true, false, true)
         );
 
         center.setAlignment(Pos.CENTER);
-        center.setHgap(this.main.w/48);
-        center.setVgap(this.main.h/32);
+        center.setHgap(this.main.w / 48);
+        center.setVgap(this.main.h / 32);
         center.setBackground(new Background(backgroundImage));
 
-        for (int i = 0; i < 24; i++){
+        for (int i = 0; i < 24; i++) {
             int num = i + 1;
 
             Jour jour = null;
             for (Jour j : Main.jours) {
-                if(j.getNumero() == num){
+                if (j.getNumero() == num) {
                     jour = j;
                     break;
                 }
             }
 
-            Image img = null;
-            if(jour.isOuverte() == false){
-                img = new Image(getClass().getResourceAsStream("/img/2026/cases/" + num + ".jpeg"));
-            } else {
-                img = new Image(getClass().getResourceAsStream("/img/2026/cases/Ouverte.jpeg"));
-            }
+            Image img = jour.isOuverte() ? OUVERTE_IMAGE : CASE_IMAGES[i];
+
             ImageView imgView = new ImageView(img);
             imgView.setFitWidth(180);
             imgView.setFitHeight(180);
@@ -67,14 +73,14 @@ public class Accueil extends BorderPane{
             btn.setStyle("-fx-background-color: transparent;");
             btn.setOnAction(new GestionJours(this.main, jour));
 
-            // if(Main.moisActuel == Month.DECEMBER && Main.jourActuel < jourActuel){
-            //     btn.setDisable(true);
-            // }
-
             int colonne = i % 6;
             int ligne = i / 6;
             center.add(btn, colonne, ligne);
         }
         return center;
+    }
+
+    public void update(){
+        this.setCenter(this.center());
     }
 }

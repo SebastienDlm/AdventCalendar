@@ -1,10 +1,15 @@
 package fr.niastiik.AdventCalendar.views;
 
+import java.util.List;
+
 import fr.niastiik.AdventCalendar.Main;
+import fr.niastiik.AdventCalendar.controllers.GestionRetourAccueil;
 import fr.niastiik.AdventCalendar.models.Jour;
 import javafx.geometry.Insets;
+import javafx.geometry.Pos;
 import javafx.scene.control.Button;
 import javafx.scene.image.Image;
+import javafx.scene.image.ImageView;
 import javafx.scene.layout.Background;
 import javafx.scene.layout.BackgroundFill;
 import javafx.scene.layout.BackgroundImage;
@@ -12,36 +17,62 @@ import javafx.scene.layout.BackgroundPosition;
 import javafx.scene.layout.BackgroundRepeat;
 import javafx.scene.layout.BackgroundSize;
 import javafx.scene.layout.BorderPane;
+import javafx.scene.layout.CornerRadii;
+import javafx.scene.layout.GridPane;
 import javafx.scene.layout.VBox;
 import javafx.scene.paint.Color;
 
-public class Case extends BorderPane{
+public class Case extends BorderPane {
+
+    private static final Image FOND_IMAGE = new Image(Case.class.getResourceAsStream("/img/2026/Fond.jpeg"));
+    private static final Image RETOUR_IMAGE = new Image(Case.class.getResourceAsStream("/img/2026/Retour.png"));
 
     private Main main;
     private Jour jour;
 
-    public Case(Main main, Jour j){
+    public Case(Main main, Jour j) {
         super();
         this.main = main;
         this.jour = j;
 
         this.setTop(this.top());
+        this.setCenter(this.center());
     }
 
-    private VBox top(){
+    private VBox top() {
         VBox top = new VBox();
+        top.setAlignment(Pos.CENTER_LEFT);
 
-        Image image = new Image(getClass().getResourceAsStream("/img/2026/Fond.jpeg"));
-        BackgroundImage backgroundImage = new BackgroundImage(
-            image, BackgroundRepeat.NO_REPEAT, BackgroundRepeat.NO_REPEAT, BackgroundPosition.CENTER,
-            new BackgroundSize(100, 100, true, true, false, true)
-        );
-        
-        Button back = new Button("Back");
+        BackgroundFill fill = new BackgroundFill(Color.web("#14254a"), CornerRadii.EMPTY, Insets.EMPTY);
+        BackgroundImage backgroundImage = new BackgroundImage(FOND_IMAGE, BackgroundRepeat.NO_REPEAT, BackgroundRepeat.NO_REPEAT, 
+            BackgroundPosition.CENTER, new BackgroundSize(1.0, 1.0, true, true, true, false));
+
+        ImageView imgBtnView = new ImageView(RETOUR_IMAGE);
+        imgBtnView.setFitWidth(160);
+        imgBtnView.setFitHeight(60);
+        imgBtnView.setPreserveRatio(true);
+
+        Button back = new Button();
+        back.setGraphic(imgBtnView);
+        back.setStyle("-fx-background-color: transparent; -fx-cursor: hand;");
+        back.setOnAction(new GestionRetourAccueil(this.main));
 
         top.getChildren().add(back);
-        top.setBackground(new Background(backgroundImage));
-        top.setPadding(new Insets(50));
+        top.setBackground(new Background(List.of(fill), List.of(backgroundImage)));
+
+        top.setPrefHeight(160);
+        top.setMinHeight(120);
+        top.setMaxHeight(160);
+        top.setPadding(new Insets(20, 30, 20, 30));
+
         return top;
+    }
+
+    public GridPane center(){
+        GridPane center = new GridPane();
+
+        System.out.println(this.jour);
+
+        return center;
     }
 }

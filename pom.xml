@@ -55,6 +55,9 @@
                 <version>0.0.8</version>
                 <configuration>
                     <mainClass>fr.niastiik.AdventCalendar.Main</mainClass>
+                    <jvmArgs>
+                        <jvmArg>-Dprism.order=sw</jvmArg>
+                    </jvmArgs>
                 </configuration>
             </plugin>
 

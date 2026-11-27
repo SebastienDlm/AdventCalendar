@@ -26,7 +26,7 @@ public class Accueil extends BorderPane{
         this.setCenter(this.center());
     }
 
-    public GridPane center(){
+    private GridPane center(){
         GridPane center = new GridPane();
 
         Image image = new Image(getClass().getResourceAsStream("/img/2026/Background.jpeg"));

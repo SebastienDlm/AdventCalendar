@@ -24,7 +24,7 @@ public class Main extends Application {
 
     public static GestionBD bd;
     private Accueil accueil;
-    public static String theme = "Moi, quand je me réincarne en Slime";
+    public static String theme;
 
     public static List<Theme> themes;
     public static List<Cadeau> cadeaux;
@@ -51,6 +51,7 @@ public class Main extends Application {
     @Override
     public void start(Stage stage) {
         this.accueil = new Accueil(this);
+        if(theme != null)
         this.scene = new Scene(this.accueil, w, h);
         stage.setTitle("AdventCalendar");
         stage.setFullScreen(false);
@@ -86,9 +87,9 @@ public class Main extends Application {
         for(Annee a : annees){
             if(a.getYear() == anneeActuel){
                 theme = a.getTheme().getNom();
+                break;
             }
         }
-
         launch(args);
     }
 }

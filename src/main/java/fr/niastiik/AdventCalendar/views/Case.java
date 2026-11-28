@@ -19,6 +19,7 @@ import javafx.scene.layout.BackgroundSize;
 import javafx.scene.layout.BorderPane;
 import javafx.scene.layout.CornerRadii;
 import javafx.scene.layout.GridPane;
+import javafx.scene.layout.StackPane;
 import javafx.scene.layout.VBox;
 import javafx.scene.paint.Color;
 
@@ -26,6 +27,8 @@ public class Case extends BorderPane {
 
     private static final Image FOND_IMAGE = new Image(Case.class.getResourceAsStream("/img/" + Main.theme + "/Fond.jpeg"));
     private static final Image RETOUR_IMAGE = new Image(Case.class.getResourceAsStream("/img/" + Main.theme + "/Retour.png"));
+
+    private static final Image FOND_CADEAU = new Image(Case.class.getResourceAsStream("/img/" + Main.theme + "/Fond_Cadeau.jpeg"));
 
     private Main main;
     private Jour jour;
@@ -71,7 +74,29 @@ public class Case extends BorderPane {
     public GridPane center(){
         GridPane center = new GridPane();
 
-        System.out.println(this.jour);
+        BackgroundFill fill = new BackgroundFill(Color.web("#14254a"), CornerRadii.EMPTY, Insets.EMPTY);
+        BackgroundSize backgroundSize = new BackgroundSize(
+            BackgroundSize.AUTO, BackgroundSize.AUTO,
+            false, false,
+            true, false
+        );
+        BackgroundImage backgroundImage = new BackgroundImage(
+            FOND_CADEAU,
+            BackgroundRepeat.NO_REPEAT,
+            BackgroundRepeat.NO_REPEAT,
+            BackgroundPosition.CENTER,
+            backgroundSize
+        );
+
+        center.setBackground(new Background(List.of(fill), List.of(backgroundImage)));
+        center.setAlignment(Pos.CENTER);
+
+        ImageView cadeau = new ImageView(jour.getCadeau().getImage());
+        cadeau.setFitWidth(350);
+        cadeau.setFitHeight(350);
+
+        GridPane.setMargin(cadeau, new Insets(40, 0, 0, 20));
+        center.add(cadeau, 0, 0);
 
         return center;
     }

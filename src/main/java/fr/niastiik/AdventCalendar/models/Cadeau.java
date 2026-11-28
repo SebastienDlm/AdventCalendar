@@ -2,6 +2,7 @@ package fr.niastiik.AdventCalendar.models;
 
 import java.io.InputStream;
 
+import fr.niastiik.AdventCalendar.Main;
 import javafx.scene.image.Image;
 
 public class Cadeau {
@@ -35,9 +36,9 @@ public class Cadeau {
             return null;
         }
 
-        InputStream is = getClass().getResourceAsStream("/img/Cadeau/2026/" + this.image);
+        InputStream is = getClass().getResourceAsStream("/img/Cadeau/" + Main.anneeActuel + "/" + this.image);
         if (is == null) {
-            System.err.println("Image introuvable : /img/Cadeau/2026/" + this.image);
+            System.err.println("Image introuvable : /img/Cadeau/" + Main.anneeActuel + "/" + this.image);
             return null;
         }
         return new Image(is);

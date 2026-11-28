@@ -11,7 +11,7 @@ L'application compte deux pages pour le moment :
 - La page d'accueil : affiche le calendrier et ses cases.
 - La page d'une case : s'adapte dynamiquement au jour sélectionné. Passer le « Jour » en paramètre à la création de la vue « Case » m'a permis d'éviter de créer 24 pages distinctes.
 
-J'envisage d'ajouter une troisième page (une page d'erreur) afin de gérer les problèmes liés à l'année en cours. Pour le moment, la base de données ne contient qu'une seule année, qui sert de référence pour charger le thème — ici Moi quand je me réincarne en Slime.
+J'envisage d'ajouter une troisième page (une page d'erreur) afin de gérer les problèmes liés à l'année en cours. Pour le moment, la base de données ne contient que les année de 2026 à 2030, qui servent de référence pour charger le thème — ici Moi quand je me réincarne en Slime.
 J'ai choisis cette algorithme pour l'automatisation de l'affichage du thème à partie de la base de donnée directement.
 
 Note : Toutes les images ont été générées par IA (via Gemini) hors les images "Cadeau".

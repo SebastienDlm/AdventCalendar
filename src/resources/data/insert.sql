@@ -10,6 +10,10 @@ insert into Cadeau (nomC, image, code) VALUES ('Moi, quand je me réincarne en S
 
 --Annees
 insert into Annee (year, idTh) values (2026, 1);
+insert into Annee (year, idTh) values (2027, 1);
+insert into Annee (year, idTh) values (2028, 1);
+insert into Annee (year, idTh) values (2029, 1);
+insert into Annee (year, idTh) values (2030, 1);
 
 
 --Jours - 2026s

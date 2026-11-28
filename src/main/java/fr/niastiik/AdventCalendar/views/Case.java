@@ -24,8 +24,8 @@ import javafx.scene.paint.Color;
 
 public class Case extends BorderPane {
 
-    private static final Image FOND_IMAGE = new Image(Case.class.getResourceAsStream("/img/Slime/Fond.jpeg"));
-    private static final Image RETOUR_IMAGE = new Image(Case.class.getResourceAsStream("/img/Slime/Retour.png"));
+    private static final Image FOND_IMAGE = new Image(Case.class.getResourceAsStream("/img/" + Main.theme + "/Fond.jpeg"));
+    private static final Image RETOUR_IMAGE = new Image(Case.class.getResourceAsStream("/img/" + Main.theme + "/Retour.png"));
 
     private Main main;
     private Jour jour;

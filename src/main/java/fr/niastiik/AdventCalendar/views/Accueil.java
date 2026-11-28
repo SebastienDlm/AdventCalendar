@@ -55,7 +55,7 @@ public class Accueil extends BorderPane{
 
             Jour jour = null;
             for (Jour j : Main.jours) {
-                if (j.getNumero() == num) {
+                if (j.getNumero() == num && j.getAnnee().getYear() == Main.anneeActuel) {
                     jour = j;
                     break;
                 }

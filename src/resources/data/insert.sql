@@ -5,7 +5,8 @@ INSERT INTO Theme (nomTh) VALUES ('Jeux vidéo');
 
 
 --Cadeaux
-insert into Cadeau (nomC, image, code) VALUES ('Moi, quand je me réincarne en Slime - Tome 31 | Ed. Momie', 'Tome 31 Ed. Momie.png', '00000-00000-00000');
+insert into Cadeau (idC, nomC, image, code) VALUES (0, 'Rien', '', '00000-00000-00000');
+insert into Cadeau (idC, nomC, image, code) VALUES (24, 'Moi, quand je me réincarne en Slime - Tome 31 | Ed. Momie', 'Tome 31 Ed. Momie.png', '00000-00000-00000');
 
 
 --Annees
@@ -19,60 +20,60 @@ insert into Annee (year, idTh) values (2030, 1);
 --Jours 
 
 --- 2026
-insert into Jour (numero, ouverte, year, idC) values (1, 'F', 2026, 1);
-insert into Jour (numero, ouverte, year, idC) values (2, 'F', 2026, 1);
-insert into Jour (numero, ouverte, year, idC) values (3, 'F', 2026, 1);
-insert into Jour (numero, ouverte, year, idC) values (4, 'F', 2026, 1);
-insert into Jour (numero, ouverte, year, idC) values (5, 'F', 2026, 1);
-insert into Jour (numero, ouverte, year, idC) values (6, 'F', 2026, 1);
+insert into Jour (numero, ouverte, year, idC) values (1, 'F', 2026, 0);
+insert into Jour (numero, ouverte, year, idC) values (2, 'F', 2026, 0);
+insert into Jour (numero, ouverte, year, idC) values (3, 'F', 2026, 0);
+insert into Jour (numero, ouverte, year, idC) values (4, 'F', 2026, 0);
+insert into Jour (numero, ouverte, year, idC) values (5, 'F', 2026, 0);
+insert into Jour (numero, ouverte, year, idC) values (6, 'F', 2026, 0);
 
-insert into Jour (numero, ouverte, year, idC) values (7, 'F', 2026, 1);
-insert into Jour (numero, ouverte, year, idC) values (8, 'F', 2026, 1);
-insert into Jour (numero, ouverte, year, idC) values (9, 'F', 2026, 1);
-insert into Jour (numero, ouverte, year, idC) values (10, 'F', 2026, 1);
-insert into Jour (numero, ouverte, year, idC) values (11, 'F', 2026, 1);
-insert into Jour (numero, ouverte, year, idC) values (12, 'F', 2026, 1);
+insert into Jour (numero, ouverte, year, idC) values (7, 'F', 2026, 0);
+insert into Jour (numero, ouverte, year, idC) values (8, 'F', 2026, 0);
+insert into Jour (numero, ouverte, year, idC) values (9, 'F', 2026, 0);
+insert into Jour (numero, ouverte, year, idC) values (10, 'F', 2026, 0);
+insert into Jour (numero, ouverte, year, idC) values (11, 'F', 2026, 0);
+insert into Jour (numero, ouverte, year, idC) values (12, 'F', 2026, 0);
 
-insert into Jour (numero, ouverte, year, idC) values (13, 'F', 2026, 1);
-insert into Jour (numero, ouverte, year, idC) values (14, 'F', 2026, 1);
-insert into Jour (numero, ouverte, year, idC) values (15, 'F', 2026, 1);
-insert into Jour (numero, ouverte, year, idC) values (16, 'F', 2026, 1);
-insert into Jour (numero, ouverte, year, idC) values (17, 'F', 2026, 1);
-insert into Jour (numero, ouverte, year, idC) values (18, 'F', 2026, 1);
+insert into Jour (numero, ouverte, year, idC) values (13, 'F', 2026, 0);
+insert into Jour (numero, ouverte, year, idC) values (14, 'F', 2026, 0);
+insert into Jour (numero, ouverte, year, idC) values (15, 'F', 2026, 0);
+insert into Jour (numero, ouverte, year, idC) values (16, 'F', 2026, 0);
+insert into Jour (numero, ouverte, year, idC) values (17, 'F', 2026, 0);
+insert into Jour (numero, ouverte, year, idC) values (18, 'F', 2026, 0);
 
-insert into Jour (numero, ouverte, year, idC) values (19, 'F', 2026, 1);
-insert into Jour (numero, ouverte, year, idC) values (20, 'F', 2026, 1);
-insert into Jour (numero, ouverte, year, idC) values (21, 'F', 2026, 1);
-insert into Jour (numero, ouverte, year, idC) values (22, 'F', 2026, 1);
-insert into Jour (numero, ouverte, year, idC) values (23, 'F', 2026, 1);
-insert into Jour (numero, ouverte, year, idC) values (24, 'F', 2026, 1);
+insert into Jour (numero, ouverte, year, idC) values (19, 'F', 2026, 0);
+insert into Jour (numero, ouverte, year, idC) values (20, 'F', 2026, 0);
+insert into Jour (numero, ouverte, year, idC) values (21, 'F', 2026, 0);
+insert into Jour (numero, ouverte, year, idC) values (22, 'F', 2026, 0);
+insert into Jour (numero, ouverte, year, idC) values (23, 'F', 2026, 0);
+insert into Jour (numero, ouverte, year, idC) values (24, 'F', 2026, 24);
 
 
 --- 2027
-insert into Jour (numero, ouverte, year, idC) values (1, 'F', 2027, 1);
-insert into Jour (numero, ouverte, year, idC) values (2, 'F', 2027, 1);
-insert into Jour (numero, ouverte, year, idC) values (3, 'F', 2027, 1);
-insert into Jour (numero, ouverte, year, idC) values (4, 'F', 2027, 1);
-insert into Jour (numero, ouverte, year, idC) values (5, 'F', 2027, 1);
-insert into Jour (numero, ouverte, year, idC) values (6, 'F', 2027, 1);
+insert into Jour (numero, ouverte, year, idC) values (1, 'F', 2027, 0);
+insert into Jour (numero, ouverte, year, idC) values (2, 'F', 2027, 0);
+insert into Jour (numero, ouverte, year, idC) values (3, 'F', 2027, 0);
+insert into Jour (numero, ouverte, year, idC) values (4, 'F', 2027, 0);
+insert into Jour (numero, ouverte, year, idC) values (5, 'F', 2027, 0);
+insert into Jour (numero, ouverte, year, idC) values (6, 'F', 2027, 0);
 
-insert into Jour (numero, ouverte, year, idC) values (7, 'F', 2027, 1);
-insert into Jour (numero, ouverte, year, idC) values (8, 'F', 2027, 1);
-insert into Jour (numero, ouverte, year, idC) values (9, 'F', 2027, 1);
-insert into Jour (numero, ouverte, year, idC) values (10, 'F', 2027, 1);
-insert into Jour (numero, ouverte, year, idC) values (11, 'F', 2027, 1);
-insert into Jour (numero, ouverte, year, idC) values (12, 'F', 2027, 1);
+insert into Jour (numero, ouverte, year, idC) values (7, 'F', 2027, 0);
+insert into Jour (numero, ouverte, year, idC) values (8, 'F', 2027, 0);
+insert into Jour (numero, ouverte, year, idC) values (9, 'F', 2027, 0);
+insert into Jour (numero, ouverte, year, idC) values (10, 'F', 2027, 0);
+insert into Jour (numero, ouverte, year, idC) values (11, 'F', 2027, 0);
+insert into Jour (numero, ouverte, year, idC) values (12, 'F', 2027, 0);
 
-insert into Jour (numero, ouverte, year, idC) values (13, 'F', 2027, 1);
-insert into Jour (numero, ouverte, year, idC) values (14, 'F', 2027, 1);
-insert into Jour (numero, ouverte, year, idC) values (15, 'F', 2027, 1);
-insert into Jour (numero, ouverte, year, idC) values (16, 'F', 2027, 1);
-insert into Jour (numero, ouverte, year, idC) values (17, 'F', 2027, 1);
-insert into Jour (numero, ouverte, year, idC) values (18, 'F', 2027, 1);
+insert into Jour (numero, ouverte, year, idC) values (13, 'F', 2027, 0);
+insert into Jour (numero, ouverte, year, idC) values (14, 'F', 2027, 0);
+insert into Jour (numero, ouverte, year, idC) values (15, 'F', 2027, 0);
+insert into Jour (numero, ouverte, year, idC) values (16, 'F', 2027, 0);
+insert into Jour (numero, ouverte, year, idC) values (17, 'F', 2027, 0);
+insert into Jour (numero, ouverte, year, idC) values (18, 'F', 2027, 0);
 
-insert into Jour (numero, ouverte, year, idC) values (19, 'F', 2027, 1);
-insert into Jour (numero, ouverte, year, idC) values (20, 'F', 2027, 1);
-insert into Jour (numero, ouverte, year, idC) values (21, 'F', 2027, 1);
-insert into Jour (numero, ouverte, year, idC) values (22, 'F', 2027, 1);
-insert into Jour (numero, ouverte, year, idC) values (23, 'F', 2027, 1);
-insert into Jour (numero, ouverte, year, idC) values (24, 'F', 2027, 1);
+insert into Jour (numero, ouverte, year, idC) values (19, 'F', 2027, 0);
+insert into Jour (numero, ouverte, year, idC) values (20, 'F', 2027, 0);
+insert into Jour (numero, ouverte, year, idC) values (21, 'F', 2027, 0);
+insert into Jour (numero, ouverte, year, idC) values (22, 'F', 2027, 0);
+insert into Jour (numero, ouverte, year, idC) values (23, 'F', 2027, 0);
+insert into Jour (numero, ouverte, year, idC) values (24, 'F', 2027, 0);

@@ -19,13 +19,13 @@ public class Accueil extends BorderPane{
 
     private final Main main;
 
-    private static final Image BG_IMAGE = new Image(Accueil.class.getResourceAsStream("/img/2026/Background.jpeg"));
-    private static final Image OUVERTE_IMAGE = new Image(Accueil.class.getResourceAsStream("/img/2026/cases/Ouverte.jpeg"));
+    private static final Image BG_IMAGE = new Image(Accueil.class.getResourceAsStream("/img/Slime/Background.jpeg"));
+    private static final Image OUVERTE_IMAGE = new Image(Accueil.class.getResourceAsStream("/img/Slime/cases/Ouverte.jpeg"));
     private static final Image[] CASE_IMAGES = new Image[24];
     static {
         for (int i = 0; i < 24; i++) {
             CASE_IMAGES[i] = new Image(
-                Accueil.class.getResourceAsStream("/img/2026/cases/" + (i + 1) + ".jpeg")
+                Accueil.class.getResourceAsStream("/img/Slime/cases/" + (i + 1) + ".jpeg")
             );
         }
     }

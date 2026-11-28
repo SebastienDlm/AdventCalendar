@@ -35,9 +35,9 @@ public class Cadeau {
             return null;
         }
 
-        InputStream is = getClass().getResourceAsStream("/img/" + this.image);
+        InputStream is = getClass().getResourceAsStream("/img/Cadeau/2026/" + this.image);
         if (is == null) {
-            System.err.println("Image introuvable : /img/" + this.image);
+            System.err.println("Image introuvable : /img/Cadeau/2026/" + this.image);
             return null;
         }
         return new Image(is);

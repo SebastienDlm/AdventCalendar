@@ -1,5 +1,7 @@
 package fr.niastiik.AdventCalendar.views;
 
+import java.time.Month;
+
 import fr.niastiik.AdventCalendar.Main;
 import fr.niastiik.AdventCalendar.controllers.GestionJours;
 import fr.niastiik.AdventCalendar.models.Jour;
@@ -72,6 +74,10 @@ public class Accueil extends BorderPane{
             btn.setGraphic(imgView);
             btn.setStyle("-fx-background-color: transparent;");
             btn.setOnAction(new GestionJours(this.main, jour));
+
+            if(Main.moisActuel != Month.DECEMBER || jour.getNumero() > Main.jourActuel){
+                btn.setDisable(true);
+            }
 
             int colonne = i % 6;
             int ligne = i / 6;

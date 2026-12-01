@@ -93,6 +93,7 @@ public class Case extends BorderPane {
         ImageView cadeau = new ImageView(jour.getCadeau().getImage());
         cadeau.setFitWidth(350);
         cadeau.setFitHeight(350);
+        cadeau.setPreserveRatio(true);
 
         GridPane.setMargin(cadeau, new Insets(40, 0, 0, 20));
         center.add(cadeau, 0, 0);

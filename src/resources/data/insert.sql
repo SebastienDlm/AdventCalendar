@@ -6,6 +6,17 @@ INSERT INTO Theme (nomTh) VALUES ('Jeux vidéo');
 
 --Cadeaux
 insert into Cadeau (idC, nomC, image, code) VALUES (0, 'Rien', '', '00000-00000-00000');
+insert into Cadeau (idC, nomC, image, code) VALUES (1, 'Card.fun | That Time I Got Reincarnated as a Slime - ASP 01 | Shizue', 'ASP01-Shizue.png', '00000-00000-00000');
+insert into Cadeau (idC, nomC, image, code) VALUES (2, 'Card.fun | That Time I Got Reincarnated as a Slime - ASP 02 | Rimuru & Millim', 'ASP01-Rimuru&Millim.png', '00000-00000-00000');
+insert into Cadeau (idC, nomC, image, code) VALUES (3, 'Rien', '', '00000-00000-00000');
+insert into Cadeau (idC, nomC, image, code) VALUES (4, 'Rien', '', '00000-00000-00000');
+insert into Cadeau (idC, nomC, image, code) VALUES (5, 'Rien', '', '00000-00000-00000');
+insert into Cadeau (idC, nomC, image, code) VALUES (6, 'Rien', '', '00000-00000-00000');
+insert into Cadeau (idC, nomC, image, code) VALUES (7, 'Rien', '', '00000-00000-00000');
+insert into Cadeau (idC, nomC, image, code) VALUES (8, 'Rien', '', '00000-00000-00000');
+insert into Cadeau (idC, nomC, image, code) VALUES (9, 'Rien', '', '00000-00000-00000');
+insert into Cadeau (idC, nomC, image, code) VALUES (10, 'Rien', '', '00000-00000-00000');
+insert into Cadeau (idC, nomC, image, code) VALUES (23, 'Rien', '', '00000-00000-00000');
 insert into Cadeau (idC, nomC, image, code) VALUES (24, 'Moi, quand je me réincarne en Slime - Tome 31 | Ed. Momie', 'Tome 31 Ed. Momie.png', '00000-00000-00000');
 
 
@@ -20,8 +31,8 @@ insert into Annee (year, idTh) values (2030, 1);
 --Jours 
 
 --- 2026
-insert into Jour (numero, ouverte, year, idC) values (1, 'F', 2026, 0);
-insert into Jour (numero, ouverte, year, idC) values (2, 'F', 2026, 0);
+insert into Jour (numero, ouverte, year, idC) values (1, 'F', 2026, 1);
+insert into Jour (numero, ouverte, year, idC) values (2, 'F', 2026, 2);
 insert into Jour (numero, ouverte, year, idC) values (3, 'F', 2026, 0);
 insert into Jour (numero, ouverte, year, idC) values (4, 'F', 2026, 0);
 insert into Jour (numero, ouverte, year, idC) values (5, 'F', 2026, 0);

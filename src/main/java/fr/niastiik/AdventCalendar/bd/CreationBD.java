@@ -15,13 +15,13 @@ public class CreationBD {
 
     public CreationBD() {
         try {
-            InputStream resource = getClass().getClassLoader().getResourceAsStream("data/base.db");
+            InputStream resource = getClass().getClassLoader().getResourceAsStream("data/calendrier.db");
 
             if (resource == null) {
                 throw new RuntimeException("Base de données introuvable !");
             }
 
-            Path dbPath = Paths.get("base.db");
+            Path dbPath = Paths.get("calendrier.db");
 
             if (!Files.exists(dbPath)) {
                 InputStream input = resource;

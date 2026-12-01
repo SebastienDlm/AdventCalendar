@@ -72,7 +72,7 @@ public class Accueil extends BorderPane{
 
             Button btn = new Button();
             btn.setGraphic(imgView);
-            btn.setStyle("-fx-background-color: transparent;");
+            btn.setStyle("-fx-background-color: transparent; -fx-cursor: hand;");
             btn.setOnAction(new GestionJours(this.main, jour));
 
             if(Main.moisActuel != Month.DECEMBER || jour.getNumero() > Main.jourActuel){

@@ -25,13 +25,13 @@ insert into Cadeau (idC, nomC, image, code) VALUES (14, 'Rien', '', '00000-00000
 insert into Cadeau (idC, nomC, image, code) VALUES (15, 'Rien', '', '00000-00000-00000');
 insert into Cadeau (idC, nomC, image, code) VALUES (16, 'Rien', '', '00000-00000-00000');
 insert into Cadeau (idC, nomC, image, code) VALUES (17, 'Rien', '', '00000-00000-00000');
-insert into Cadeau (idC, nomC, image, code) VALUES (18, 'Rien', '', '00000-00000-00000');
+insert into Cadeau (idC, nomC, image, code) VALUES (18, 'Moi, quand je me réincarne en Slime - Tome 31 | Ed. Momie', 'Tome 31 Ed. Momie.png', '00000-00000-00000');
 insert into Cadeau (idC, nomC, image, code) VALUES (19, 'Rien', '', '00000-00000-00000');
 insert into Cadeau (idC, nomC, image, code) VALUES (20, 'Rien', '', '00000-00000-00000');
 insert into Cadeau (idC, nomC, image, code) VALUES (21, 'Rien', '', '00000-00000-00000');
 insert into Cadeau (idC, nomC, image, code) VALUES (22, 'Rien', '', '00000-00000-00000');
 insert into Cadeau (idC, nomC, image, code) VALUES (23, 'Rien', '', '00000-00000-00000');
-insert into Cadeau (idC, nomC, image, code) VALUES (24, 'Moi, quand je me réincarne en Slime - Tome 31 | Ed. Momie', 'Tome 31 Ed. Momie.png', '00000-00000-00000');
+insert into Cadeau (idC, nomC, image, code) VALUES (24, 'Rien', '', '00000-00000-00000');
 
 --- 2027
 --------

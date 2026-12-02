@@ -17,14 +17,14 @@ insert into Cadeau (idC, nomC, image, code) VALUES (6, 'Card.fun | That Time I G
 insert into Cadeau (idC, nomC, image, code) VALUES (7, 'Card.fun | That Time I Got Reincarnated as a Slime - ASP01 | Shizue', 'ASP01-Shizue.png', '00000-00000-00000');
 insert into Cadeau (idC, nomC, image, code) VALUES (8, 'Card.fun | That Time I Got Reincarnated as a Slime - ASP02 | Rimuru & Millim', 'ASP01-Rimuru&Millim.png', '00000-00000-00000');
 insert into Cadeau (idC, nomC, image, code) VALUES (9, 'Card.fun | That Time I Got Reincarnated as a Slime - Binder 3x3', 'Binder Card.fun Slime.png', '00000-00000-00000');
-insert into Cadeau (idC, nomC, image, code) VALUES (10, 'Rien', '', '00000-00000-00000');
+insert into Cadeau (idC, nomC, image, code) VALUES (10, 'ABYstyle | Moi, quand je me réincarne en Slime - Porte-cles Acryl Rimuru', 'AcrylRimuru.png', '00000-00000-00000');
 insert into Cadeau (idC, nomC, image, code) VALUES (11, 'Rien', '', '00000-00000-00000');
 insert into Cadeau (idC, nomC, image, code) VALUES (12, 'Rien', '', '00000-00000-00000');
 insert into Cadeau (idC, nomC, image, code) VALUES (13, 'Rien', '', '00000-00000-00000');
 insert into Cadeau (idC, nomC, image, code) VALUES (14, 'Rien', '', '00000-00000-00000');
 insert into Cadeau (idC, nomC, image, code) VALUES (15, 'Rien', '', '00000-00000-00000');
 insert into Cadeau (idC, nomC, image, code) VALUES (16, 'Rien', '', '00000-00000-00000');
-insert into Cadeau (idC, nomC, image, code) VALUES (17, 'Rien', '', '00000-00000-00000');
+insert into Cadeau (idC, nomC, image, code) VALUES (17, 'Moi, quand je me réincarne en Slime : Trinité - Tome 12', 'Moi, quand je me réincarne en Slime : Trinité - Tome 12.png', '00000-00000-00000');
 insert into Cadeau (idC, nomC, image, code) VALUES (18, 'Moi, quand je me réincarne en Slime - Tome 31 | Ed. Momie', 'Tome 31 Ed. Momie.png', '00000-00000-00000');
 insert into Cadeau (idC, nomC, image, code) VALUES (19, 'Rien', '', '00000-00000-00000');
 insert into Cadeau (idC, nomC, image, code) VALUES (20, 'Rien', '', '00000-00000-00000');

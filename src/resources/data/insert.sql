@@ -23,15 +23,15 @@ insert into Cadeau (idC, nomC, image, code) VALUES (12, 'Moi, quand je me réinc
 insert into Cadeau (idC, nomC, image, code) VALUES (13, 'Moi, quand je me réincarne en Slime - Balle Anti-Stress', 'Moi, quand je me réincarne en Slime - Balle Anti-Stress.png', '00000-00000-00000');
 insert into Cadeau (idC, nomC, image, code) VALUES (14, 'Moi, quand je me réincarne en Slime - Stickers Mureaux', 'Moi, quand je me réincarne en Slime - Stickers Mureaux.png', '00000-00000-00000');
 insert into Cadeau (idC, nomC, image, code) VALUES (15, 'Ichiban Kuji Tensei Shitara Slime Datta Ken ~Rimuru-sama Festival Edition~ - Shikishi Millim Nava', 'Ichiban Kuji - Shikishi Millim.png', '00000-00000-00000');
-insert into Cadeau (idC, nomC, image, code) VALUES (16, 'Rien', '', '00000-00000-00000');
+insert into Cadeau (idC, nomC, image, code) VALUES (16, 'Moi, quand je me réincarne en Slime - Shikishi 15 ans Kurokawa', 'Moi, quand je me réincarne en Slime - Shikishi 15 ans Kurokawa.png', '00000-00000-00000');
 insert into Cadeau (idC, nomC, image, code) VALUES (17, 'Moi, quand je me réincarne en Slime : Trinité - Tome 12', 'Moi, quand je me réincarne en Slime - Trinité - Tome 12.png', '00000-00000-00000');
 insert into Cadeau (idC, nomC, image, code) VALUES (18, 'Moi, quand je me réincarne en Slime - Tome 31 | Ed. Momie', 'Tome 31 Ed. Momie.png', '00000-00000-00000');
-insert into Cadeau (idC, nomC, image, code) VALUES (19, 'Rien', '', '00000-00000-00000');
-insert into Cadeau (idC, nomC, image, code) VALUES (20, 'Rien', '', '00000-00000-00000');
-insert into Cadeau (idC, nomC, image, code) VALUES (21, 'Rien', '', '00000-00000-00000');
-insert into Cadeau (idC, nomC, image, code) VALUES (22, 'Rien', '', '00000-00000-00000');
-insert into Cadeau (idC, nomC, image, code) VALUES (23, 'Rien', '', '00000-00000-00000');
-insert into Cadeau (idC, nomC, image, code) VALUES (24, 'Rien', '', '00000-00000-00000');
+insert into Cadeau (idC, nomC, image, code) VALUES (19, 'Crunchyroll Premium FAN - Abonnement 1 mois', '1 mois Crunchyroll.png', '00000-00000-00000');
+insert into Cadeau (idC, nomC, image, code) VALUES (20, 'Moi, quand je me réincarne en Slime - Saison 1 | Blu-ray', 'Moi, quand je me réincarne en Slime - Saison 1 Blu-ray.jpeg', '00000-00000-00000');
+insert into Cadeau (idC, nomC, image, code) VALUES (21, 'Moi, quand je me réincarne en Slime - Tome 28 | Ed. Collector', 'Tome 28 Collector.jpg', '00000-00000-00000');
+insert into Cadeau (idC, nomC, image, code) VALUES (22, 'Moi, quand je me réincarne en Slime - Tome 30 | Ed. CanalBD', 'Tome 30 Ed. CanalBD.png', '00000-00000-00000');
+insert into Cadeau (idC, nomC, image, code) VALUES (23, 'Moi, quand je me réincarne en Slime ISEKAI Chronicles', 'Moi, quand je me réincarne en Slime ISEKAI Chronicles.jpg', '00000-00000-00000');
+insert into Cadeau (idC, nomC, image, code) VALUES (24, 'Katana de Limule Tempest', 'Katana de Limule Tempest.jpg', '00000-00000-00000');
 
 --- 2027
 --------

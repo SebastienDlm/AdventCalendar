@@ -27,7 +27,7 @@ insert into Cadeau (idC, nomC, image, code) VALUES (16, 'Moi, quand je me réinc
 insert into Cadeau (idC, nomC, image, code) VALUES (17, 'Moi, quand je me réincarne en Slime : Trinité - Tome 12', 'Moi, quand je me réincarne en Slime - Trinité - Tome 12.png', '00000-00000-00000');
 insert into Cadeau (idC, nomC, image, code) VALUES (18, 'Moi, quand je me réincarne en Slime - Tome 31 | Ed. Momie', 'Tome 31 Ed. Momie.png', '00000-00000-00000');
 insert into Cadeau (idC, nomC, image, code) VALUES (19, 'Crunchyroll Premium FAN - Abonnement 1 mois', '1 mois Crunchyroll.png', '00000-00000-00000');
-insert into Cadeau (idC, nomC, image, code) VALUES (20, 'Moi, quand je me réincarne en Slime - Saison 1 | Blu-ray', 'Moi, quand je me réincarne en Slime - Saison 1 Blu-ray.jpeg', '00000-00000-00000');
+insert into Cadeau (idC, nomC, image, code) VALUES (20, 'Moi, quand je me réincarne en Slime - Saison 1 | Blu-ray', 'Moi, quand je me réincarne en Slime - Saison 1 Blu-ray.jpg', '00000-00000-00000');
 insert into Cadeau (idC, nomC, image, code) VALUES (21, 'Moi, quand je me réincarne en Slime - Tome 28 | Ed. Collector', 'Tome 28 Collector.jpg', '00000-00000-00000');
 insert into Cadeau (idC, nomC, image, code) VALUES (22, 'Moi, quand je me réincarne en Slime - Tome 30 | Ed. CanalBD', 'Tome 30 Ed. CanalBD.png', '00000-00000-00000');
 insert into Cadeau (idC, nomC, image, code) VALUES (23, 'Moi, quand je me réincarne en Slime ISEKAI Chronicles', 'Moi, quand je me réincarne en Slime ISEKAI Chronicles.jpg', '00000-00000-00000');

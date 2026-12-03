@@ -5,9 +5,11 @@ import java.util.List;
 import fr.niastiik.AdventCalendar.Main;
 import fr.niastiik.AdventCalendar.controllers.GestionRetourAccueil;
 import fr.niastiik.AdventCalendar.models.Jour;
+import javafx.geometry.HPos;
 import javafx.geometry.Insets;
 import javafx.geometry.Pos;
 import javafx.scene.control.Button;
+import javafx.scene.control.Label;
 import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
 import javafx.scene.layout.Background;
@@ -95,8 +97,22 @@ public class Case extends BorderPane {
         cadeau.setFitHeight(350);
         cadeau.setPreserveRatio(true);
 
-        GridPane.setMargin(cadeau, new Insets(40, 0, 0, 20));
+        GridPane.setMargin(cadeau, new Insets(200, 0, 0, 0));
         center.add(cadeau, 0, 0);
+        GridPane.setHalignment(cadeau, HPos.CENTER);
+
+        Label lab = new Label(jour.getCadeau().getNom());
+        lab.setStyle(
+            "-fx-font-size: 24px; " +
+            "-fx-text-fill: black; " +
+            "-fx-font-weight: bold; " +
+            "-fx-background-color: white; " +
+            "-fx-padding: 8px 16px; " +
+            "-fx-background-radius: 8px;"
+        );
+        GridPane.setMargin(lab, new Insets(80, 0, 0, 0)); 
+        center.add(lab, 0, 10);
+        GridPane.setHalignment(lab, HPos.CENTER);
 
         return center;
     }
